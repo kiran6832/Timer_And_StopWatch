@@ -1,0 +1,31 @@
+
+.containerstop{
+    font-family: sans-serif;
+    font-size: 50px;
+    box-shadow: 5px 5px 12px;
+    border-radius: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 30px;
+}
+button{
+    font-size: 20px;
+    box-shadow: 5px 5px 12px;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 30px;
+    margin-left: 50px;
+    background-color: aquamarine;
+}
+.stopwatch{
+    box-shadow: 5px 5px 12px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: -80px;
+   justify-content: space-around;
+   margin-top: 50px;
+}

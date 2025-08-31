@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+        <link rel="stylesheet" href="./style.css">
+         <link rel="stylesheet" href="./stylestopwatch.css">
+    
+    </head>
+    <body>
+        <div class="container">
+            <p id="p1">TIMER AND STOP WATCH</p>
+            <p id="p2">clock</p>
+            <div class="timer">
+                <div class="hours">
+                    <p class="NM" id="hour">00</p>
+                    <p class="type">Hours</p>
+                </div>
+                <span>:</span>
+                <div class="mintues">
+                    <p class="NM" id="min">00</p>
+                    <p class="type">mintues</p>
+                </div>
+                <span>:</span>
+
+                <div class="seconds">
+                    <p class="NM" id="sec">00</p>
+                    <p class="type">seconds</p>
+                </div>
+                <span>:</span>
+                <div class="am-pm">
+                    <p class="NM" id="ampm">AM</p>
+                    <p class="type" id="otherampm"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="containerstop" id="stopwatch">
+        <p>stop watch</p>
+        <div class="timer stopwatch">
+            00 : 00 : 00 : 000
+        </div>
+        <div>
+            <button id="start">Start</button>
+            <button id="pause">Pause</button>
+            <button id="reset">Reset</button>
+        </div>
+    </div>
+        <script src="./script.js"></script>
+        <script src="./scriptstopwatch.js"></script>
+    
+    </body>
+</html>
